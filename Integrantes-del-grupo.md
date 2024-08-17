@@ -16,4 +16,4 @@ Estas son las personas que  hacen posible M.A.S.C MOBILE.
 
 :small_orange_diamond: LEYTON, WILLIAM BERNARDO
 
-:small_orange_diamond: 
+:small_orange_diamond: LEYTON SEGOVIA, ALEJANDRO ANTONIO
