@@ -39,7 +39,7 @@ PENDIENTES
 
 
 # Dailys    
-## 20 de Agosto de 2024
+## 23 de Agosto de 2024
 
 ### Daily #02 |  integrado por el equipo en su conjunto
 Tiempo dedicado: 30 min
