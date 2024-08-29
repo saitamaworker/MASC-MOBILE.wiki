@@ -14,4 +14,4 @@ Oportunidades de Mejora:
 * Identificación Temprana de Riesgos: Implementar sesiones específicas para identificar y planificar la mitigación de posibles riesgos y desafíos técnicos.
 
 
-  Ideaboardz Retrospective Sprint 0[Link](https://ideaboardz.com/for/MASC-%20Sprint%200/5366403)
+ [ Ideaboardz Retrospective Sprint 0](https://ideaboardz.com/for/MASC-%20Sprint%200/5366403)
