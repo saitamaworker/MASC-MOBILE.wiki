@@ -1,6 +1,6 @@
 # Sprint Review | Sprint 0 - 2024
 ## 29 de Agosto de 2024
-### Equipo de Desarrollo: Equipo MASC Mobile
+
 
 INTRODUCCION
 
