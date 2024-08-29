@@ -74,4 +74,15 @@ PENDIENTES
 * Definir US/TK en el Kanban y asignarlo en el milestone.----» Todos
 * Revisar el backlog (esta en doc “Sprint backlog” de la carpeta de DRIVE) y adaptarlo al proyecto de APP mobile ----» Todos
 
+# Dailys    
+## 28 de Agosto de 2024
+
+### Daily #04 |  integrado por el equipo en su conjunto
+Tiempo dedicado: 30 min
+
+MINUTA
+* Se definen los requerimientos del software.
+* Se definieron US/TK en el Kanban y fueron asignados en el milestone.
+* Se verifica el product backlog y se adapta al proyecto de APP mobile.
+
 
