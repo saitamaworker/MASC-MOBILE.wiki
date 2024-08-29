@@ -4,8 +4,9 @@
 
 INTRODUCCION
 
-* Durante el Sprint 0 de nuestro proyecto MASC Mobile, nos enfocamos en establecer las bases sólidas para el desarrollo exitoso de la aplicación móvil que transformará nuestra versión web existente en una experiencia móvil optimizada. Este sprint se centró principalmente en el análisis y diseño del proyecto, la definición de requerimientos, la creación de historias de usuario y la configuración del flujo de trabajo en GitHub.
-A lo largo de este periodo, hemos colaborado de manera efectiva mediante reuniones diarias que facilitaron la comunicación y la alineación de objetivos entre todos los integrantes del equipo.
+* Durante el Sprint 0 de nuestro proyecto MASC Mobile, nos enfocamos en establecer las bases sólidas para el desarrollo exitoso de la aplicación móvil que transformará nuestra versión web existente en una experiencia móvil optimizada. 
+* Este sprint se centró principalmente en el análisis y diseño del proyecto, la definición de requerimientos, la creación de historias de usuario y la configuración del flujo de trabajo en GitHub.
+* A lo largo de este periodo, hemos colaborado de manera efectiva mediante reuniones diarias que facilitaron la comunicación y la alineación de objetivos entre todos los integrantes del equipo.
 
 OBJETIVOS
 
