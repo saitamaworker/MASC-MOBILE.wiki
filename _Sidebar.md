@@ -4,6 +4,7 @@
 * [Guía para un trabajo en equipo efectivo](https://github.com/saitamaworker/MASC-MOBILE/wiki/Gu%C3%ADa-para-un-Trabajo-en-Equipo-Efectivo)
 * [Documentación MASC MOBILE](https://github.com/saitamaworker/MASC-MOBILE/wiki/Documentacion-MASC-MOBILE)
 * [Ciberseguridad](https://github.com/saitamaworker/MASC-MOBILE/wiki/Ciberseguridad)
+  * [Plan de Seguridad y Buenas Practicas](https://github.com/saitamaworker/MASC-MOBILE/wiki/Plan-de-Seguridad)
 * [Testing](https://github.com/saitamaworker/MASC-MOBILE/wiki/Testing)
   * [Test Case](https://docs.google.com/spreadsheets/d/1Hp7wPM4GymhfwxpvKlqFhnObeKVasCMN/edit?gid=620802708#gid=620802708)
 * [Minutas de reuniones | Sprint 0](https://github.com/saitamaworker/MASC-MOBILE/wiki/Minutas-de-reuniones-%7C-Sprint-0)
