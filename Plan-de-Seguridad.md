@@ -1,3 +1,6 @@
+
+## Plan de Seguridad: Políticas y Buenas Prácticas
+
 1. **Política de Autenticación Fuerte**  
    **Descripción**: Implementar autenticación multifactor (MFA) y contraseñas robustas.  
    **Vulnerabilidad/ataques prevenidos**: Previene ataques de **fuerza bruta**, **phishing** y **robo de credenciales**.  
