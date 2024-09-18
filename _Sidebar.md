@@ -3,7 +3,8 @@
 * [Integrantes del grupo](https://github.com/saitamaworker/MASC-MOBILE/wiki/Integrantes-del-grupo)
 * [Guía para un trabajo en equipo efectivo](https://github.com/saitamaworker/MASC-MOBILE/wiki/Gu%C3%ADa-para-un-Trabajo-en-Equipo-Efectivo)
 * [Documentación MASC MOBILE](https://github.com/saitamaworker/MASC-MOBILE/wiki/Documentacion-MASC-MOBILE)
-* [Testing](https://docs.google.com/spreadsheets/d/1Hp7wPM4GymhfwxpvKlqFhnObeKVasCMN/edit?gid=620802708#gid=620802708)
+* [Testing]
+  *[Test Case](https://docs.google.com/spreadsheets/d/1Hp7wPM4GymhfwxpvKlqFhnObeKVasCMN/edit?gid=620802708#gid=620802708)
 * [Minutas de reuniones | Sprint 0](https://github.com/saitamaworker/MASC-MOBILE/wiki/Minutas-de-reuniones-%7C-Sprint-0)
   * [Daylis Stand-ups](https://github.com/saitamaworker/MASC-MOBILE/wiki/Daylis-Stand%E2%80%90ups-%7C-Sprint-0)
   * [Sprint Review](https://github.com/saitamaworker/MASC-MOBILE/wiki/Sprint-Review-%7C-Sprint-0)
