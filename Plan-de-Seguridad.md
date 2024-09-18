@@ -1,8 +1,8 @@
 
 ## Plan de Seguridad: Políticas y Buenas Prácticas
 
-1. **Política de Autenticación Fuerte**  
-   **Descripción**: Implementar autenticación multifactor (MFA) y contraseñas robustas.  
+1. **Política de Autenticación Segura**  
+   **Descripción**: Implementar autenticación multifactor (MFA) y contraseñas seguras.  
    **Vulnerabilidad/ataques prevenidos**: Previene ataques de **fuerza bruta**, **phishing** y **robo de credenciales**.  
    **Fundamentación**: Utilizando MFA, incluso si un atacante obtiene las credenciales de un usuario, necesitará una segunda forma de autenticación (código, aplicación, etc.) para acceder a la cuenta. Además, las contraseñas deben tener requisitos mínimos de longitud y complejidad para mitigar los ataques de fuerza bruta.
 
