@@ -1,6 +1,6 @@
 Sprint 01 - 2024
 
-15 de Agosto de 2024
+30 de agosto de 2024
 Sprint Planning | integrado por el equipo en su conjunto
 Tiempo dedicado: 2 horas
 
@@ -18,83 +18,122 @@ Crear el proyecto en Android Studio → Eduardo.
 Analizar sistema de branching a utilizar → Todos.
 Investigar movimientos emergentes en el mercado → Todos.
 
-20 de Agosto de 2024
-Daily #01 | integrado por el equipo en su conjunto
+
+Daily #01 | 1 de septiembre de 2024
 Tiempo dedicado: 30 min
-
 MINUTA
 
-Se crea el proyecto Masc Mobile en Android Studio y se sube al GitHub para ser clonado por el equipo.
-Todo el equipo tiene permisos de editor en carpeta drive. Se editará el doc IEEE 830 del cuatrimestre pasado, adaptándolo a la versión mobile.
-Devolución de propuestas de proyecto: aportamos ideas en forma de US/TK para comenzar a dar forma a la nueva versión.
-Se utilizará un sistema de branching donde cada dev trabaje en una rama independiente.
+Se revisa el modelo relacional del proyecto y se proponen modificaciones para ajustarlo a las necesidades de la app móvil.
+Se comienza con la creación de las APIs en Django necesarias para la nueva funcionalidad móvil.
+Se asignan tareas individuales para la creación de activities y pantalla de contacto en Android Studio.
 
 PENDIENTES
 
-Definir los requerimientos del software → Todos.
-Editar el doc IEEE 830 del cuatrimestre pasado, adaptándolo a la versión mobile.
-Revisar el backlog (está en doc “Sprint backlog” de la carpeta de DRIVE) y adaptarlo al proyecto de APP mobile → Todos.
-25 de Agosto de 2024
-Daily #02 | integrado por el equipo en su conjunto
-Tiempo dedicado: 25 min
+Actualizar la base de datos con las nuevas tablas ----» Alejandra
+Crear las activities de navegabilidad ----» Todos
+Definir los casos de prueba iniciales ----» Todos
 
-MINUTA
 
-Revisión de requerimientos del software y adaptación de las user stories para la versión mobile.
-Se comenzó con el diseño de las primeras activities para la navegación.
-Discusión sobre la estructura del modelo relacional y posibles cambios en la base de datos.
-Evaluación de la implementación de JWT como autenticación para el backend.
-
-PENDIENTES
-
-Continuar trabajando en las activities para navegabilidad → Todos.
-Actualizar modelo de base de datos si es necesario → Eduardo.
-Implementar autenticación con JWT → Todos.
-30 de Agosto de 2024
-Daily #03 | integrado por el equipo en su conjunto
+Daily #02 | 3 de septiembre de 2024
 Tiempo dedicado: 30 min
-
 MINUTA
 
-Se avanzó en el diseño de las activities.
-El modelo de base de datos fue revisado y actualizado para incluir nuevas tablas.
-Implementación básica de la autenticación con JWT en el backend.
-Se comenzó con el diseño de la pantalla de contacto.
+Se discute el diseño de la pantalla de contacto y la estructura de las activities.
+Revisión del IEEE830 para incluir las nuevas modificaciones del proyecto.
+Se avanza en la planificación de la autenticación con JWT.
 
 PENDIENTES
 
-Finalizar las activities y diseñar la pantalla de contacto → Todos.
-Ajustar APIs en Django según los requerimientos del frontend → Alejandra.
-Continuar con la documentación en el IEEE 830 → Todos.
-5 de Septiembre de 2024
-Daily #04 | integrado por el equipo en su conjunto
+Continuar con la integración del backend ----» Todos
+Diseñar el plan de seguridad para la app ----» Todos
+Comenzar la documentación de pruebas en la Wiki ----» Todos
+
+
+Daily #03 | 5 de septiembre de 2024
 Tiempo dedicado: 30 min
-
 MINUTA
 
-Las activities están en su fase final y el equipo está integrando las pantallas.
-El sistema de autenticación está funcional con JWT.
-Actualización del backlog con nuevas tareas surgidas durante el sprint.
-Se planifican casos de prueba para las diferentes funciones de la app mobile.
+Se realiza la primera integración de las APIs actualizadas en Django.
+Se sube un video preliminar mostrando la navegación básica entre las activities.
+Se revisa la pantalla de contacto, pendiente de ajustes en el diseño.
 
 PENDIENTES
 
-Grabar video de navegabilidad → Eduardo.
-Documentar las capturas de pantalla de las activities en el IEEE 830 → Todos.
-Crear plan de pruebas y registrar casos en la WIKI → Todos.
-15 de Septiembre de 2024
-Daily #05 | integrado por el equipo en su conjunto
-Tiempo dedicado: 35 min
+Documentar el plan de seguridad en la Wiki ----» Todos
+Hacer pruebas iniciales de navegabilidad ----» Todos
+Ajustar la pantalla de contacto según feedback ----» Todos
 
+
+Daily #04 | 8 de septiembre de 2024
+Tiempo dedicado: 30 min
 MINUTA
 
-Revisión final de navegabilidad y ajustes en el frontend.
-El backend ya está actualizado con las nuevas APIs.
-Los casos de prueba están documentados y subidos a la WIKI.
-Se diseña el plan de seguridad con Auth0 y se prepara la publicación en la WIKI.
+Se finaliza la primera versión del plan de seguridad, enfocada en ataques como XSS y CSRF.
+Se realizan los ajustes finales a las APIs de contacto y navegabilidad.
+Se discute la planificación de pruebas y el formato para registrar los test cases en la Wiki.
 
 PENDIENTES
 
-Mergear a la rama main según el esquema de branching → Todos.
-Subir el video de navegabilidad y documentar avances en la WIKI → a designar.
-Revisión de seguridad y validación de vulnerabilidades → Todos.
+Realizar merge a la rama main ----» A designar
+Planificar casos de prueba adicionales ----» Todos
+Completar el ANEXO II en el IEEE830 con capturas de las activities ----» Todos
+
+
+Daily #05 | 10 de septiembre de 2024
+Tiempo dedicado: 30 min
+MINUTA
+
+Se completa el merge de la primera versión funcional a la rama main.
+Se crean dos casos de prueba por cada integrante en base a los criterios de aceptación definidos.
+Se ajustan los milestones y el kanban con las tareas completadas y en progreso.
+
+PENDIENTES
+
+Actualizar la documentación de pruebas en la Wiki ----» Todos
+Hacer un segundo video mostrando el flujo completo de la aplicación ----» A designar
+Verificar la estabilidad de la rama main ----» Todos
+
+
+Daily #06 | 12 de septiembre de 2024
+Tiempo dedicado: 30 min
+MINUTA
+
+Se documenta en la Wiki el plan de seguridad y autenticación.
+Revisión de los test cases, asegurando que cumplan con los criterios de aceptación.
+Se discute el progreso del diseño de las activities y la navegabilidad.
+
+PENDIENTES
+
+Realizar pruebas funcionales sobre las APIs ----» Todos
+Subir el video final del recorrido en la aplicación
+Finalizar la revisión del IEEE830 ----» Todos
+
+
+Daily #07 | 15 de septiembre de 2024
+Tiempo dedicado: 30 min
+MINUTA
+
+Se completa el diseño final de las activities.
+Se verifica la autenticación con JWT y su integración en la app móvil.
+El equipo finaliza la planificación de la entrega de evidencias del Sprint 1.
+
+PENDIENTES
+
+Subir las evidencias del Sprint 1 ----» Todos
+Finalizar las pruebas de seguridad ----» Todos
+Mantener actualizada la Wiki con avances individuales ----» Todos
+
+
+Daily #08 | 18 de septiembre de 2024
+Tiempo dedicado: 30 min
+MINUTA
+
+Cierre del Sprint 1. Se verifican los objetivos alcanzados.
+Todos los casos de prueba están documentados y ejecutados, resultados cargados en la Wiki.
+Se actualiza la rama main con la versión estable del proyecto y se registra el progreso en el IEEE830.
+
+PENDIENTES
+
+Preparar el Sprint 2 ----» Todos
+Revisión final del IEEE830 ----» Todos
+Feedback del equipo sobre el sprint finalizado ----» Todos
