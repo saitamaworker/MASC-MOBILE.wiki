@@ -26,3 +26,5 @@ Mejorar la puntualidad en las dailys: Se definirá un horario fijo y más estric
 Mejorar la planificación de los casos de prueba: Definir los criterios de aceptación y los test cases en fases iniciales del sprint para evitar retrasos.
 Reforzar la distribución del trabajo: Asignar tareas más claras y balanceadas, y revisar los roles de cada miembro para asegurar que todos contribuyan de manera equitativa.
 Compromiso con las dailys: Asegurarnos de que todos los integrantes estén presentes y puntuales en las reuniones diarias, para revisar los avances y desafíos a tiempo.
+
+ [ Ideaboardz Retrospective Sprint 01](https://ideaboardz.com/for/RETROSPECTIVE/5384088)
