@@ -27,6 +27,7 @@
    **Fundamentación**: Mantener el sistema actualizado y parchear vulnerabilidades asegura que no se puedan explotar fallas conocidas, reduciendo el riesgo de ataques como el **ransomware** y otros ataques a software desactualizado.
 
 6. **Autenticacion con Auth0 o JWT**
+
    **Descripción**: Implementación de un sistema de autenticación segura basado en tokens utilizando Auth0 o JSON Web Tokens (JWT) para la protección de las credenciales de los usuarios y el control de acceso en la aplicación móvil. Este sistema permite gestionar sesiones de usuario sin la necesidad de almacenar contraseñas en el dispositivo móvil, asegurando que solo usuarios autenticados puedan acceder a los recursos protegidos.
    **Vulnerabilidad/ataques prevenidos:** Previene ataques de suplantación de identidad y secuestro de sesiones. Protege contra accesos no autorizados mediante la verificación de la validez del token antes de otorgar acceso a recursos privados de la API. Además, el uso de tokens con expiración ayuda a mitigar los riesgos asociados con tokens comprometidos.
    **Fundamentación:** La autenticación mediante JWT o Auth0 es una práctica recomendada en el desarrollo de aplicaciones móviles, ya que permite una autenticación sin estado, mejorando la escalabilidad y la seguridad. Al asegurar las comunicaciones entre el frontend (app móvil) y el backend, se reduce el riesgo de que atacantes intercepten o modifiquen datos sensibles. Los tokens firmados y encriptados impiden su falsificación y permiten identificar de forma confiable a los usuarios.
