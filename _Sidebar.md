@@ -7,6 +7,7 @@
 * [Ciberseguridad](https://github.com/saitamaworker/MASC-MOBILE/wiki/Ciberseguridad)
   * [Plan de Seguridad y Buenas Practicas](https://github.com/saitamaworker/MASC-MOBILE/wiki/Plan-de-Seguridad)
   * [Amenazas Potenciales](https://github.com/saitamaworker/MASC-MOBILE/wiki/Amenazas-Potenciales-de-Seguridad)
+  * [Políticas de Seguridad Detallada](https://github.com/saitamaworker/MASC-MOBILE/wiki/Politica-de-Seguridad-detalladas)
 * [Testing](https://github.com/saitamaworker/MASC-MOBILE/wiki/Testing)
   * [Test Case](https://docs.google.com/spreadsheets/d/1Hp7wPM4GymhfwxpvKlqFhnObeKVasCMN/edit?gid=620802708#gid=620802708)
 * [Minutas de reuniones | Sprint 0](https://github.com/saitamaworker/MASC-MOBILE/wiki/Minutas-de-reuniones-%7C-Sprint-0)
