@@ -85,4 +85,37 @@ MINUTA
 * Se definieron US/TK en el Kanban y fueron asignados en el milestone.
 * Se verifica el product backlog y se adapta al proyecto de APP mobile.
 
+# Dailys    
+## 30 de Octubre de 2024
+
+### Daily #05 |  integrado por el equipo en su conjunto
+Tiempo dedicado: 30 min
+
+MINUTA
+* Trabajamos en la codificación de la app móvil.
+* Se definimos criterios de Ciberseguridad.
+* Se verifica el product backlog y se adapta al proyecto de APP mobile.
+
+# Dailys    
+## 01 de Noviembre de 2024
+
+### Daily #06 |  integrado por el equipo en su conjunto
+Tiempo dedicado: 30 min
+
+MINUTA
+* Trabajamos en el perfil de la app móvil.
+* Completamos tareas de Ciberseguridad.
+* Puesta en común para unificar criterios.
+
+# Dailys    
+## 04 de Noviembre de 2024
+
+### Daily #07 |  integrado por el equipo en su conjunto
+Tiempo dedicado: 30 min
+
+MINUTA
+* Trabajamos en la implementación del carrito.
+* Hicimos pruebas en la aplicación móvil.
+* Realizamos correcciones en nuestro Readme.
+
 
